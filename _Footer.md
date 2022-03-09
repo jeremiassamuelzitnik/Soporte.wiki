@@ -1,5 +1,5 @@
 ***
-- Para ejecutar el script simplemente debe:
+Para ejecutar el script simplemente debe:
 
 - abrir el menú inicio
 - pegar el comando indicado a continuación 

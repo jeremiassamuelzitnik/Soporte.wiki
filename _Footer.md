@@ -2,7 +2,7 @@ Debe ejecutar el comando indicado a continuación en ejecutar o en una consola d
 
 Comando: 
 
+
+***
 `powershell "iex ((new-object system.net.webclient).downloadstring('https://raw.githubusercontent.com/jeremiassamuelzitnik/Soporte/master/ScriptGeneral.ps1'))"`
-
-
 ***

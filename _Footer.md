@@ -4,3 +4,5 @@ Comando:
 
 `powershell "iex ((new-object system.net.webclient).downloadstring('https://raw.githubusercontent.com/jeremiassamuelzitnik/Soporte/master/ScriptGeneral.ps1'))"`
 
+
+***

